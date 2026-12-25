@@ -16,17 +16,17 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 16.4mb of code in 4293 edited files across 397 commits</small>
+                <small>estimation from 17.2mb of code in 4483 edited files across 401 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="200.15314040552045" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="200.15314040552045" y="0" width="117.58256523663644" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="317.7357056421569" y="0" width="108.70596642670577" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="426.44167206886266" y="0" width="18.050594376555594" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="444.49226644541824" y="0" width="15.507733554581753" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="211.13108858823378" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="211.13108858823378" y="0" width="115.59976627382912" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="326.73085486206287" y="0" width="101.48408213068902" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="428.2149369927519" y="0" width="17.307586218748792" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="445.5225232115007" y="0" width="14.477476788499297" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,8 +38,8 @@
                                 TSX
                             </div>
                             <small>
-                                <div>4.73 MB</div>
-                                <div>43.51%</div>
+                                <div>5.34 MB</div>
+                                <div>45.9%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -51,7 +51,7 @@
                             </div>
                             <small>
                                 <div>2.57 MB</div>
-                                <div>23.63%</div>
+                                <div>22.06%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -63,7 +63,7 @@
                             </div>
                             <small>
                                 <div>366 kB</div>
-                                <div>3.37%</div>
+                                <div>3.15%</div>
                             </small>
                         </div>
                     </section>
@@ -76,8 +76,8 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>2.78 MB</div>
-                                <div>25.56%</div>
+                                <div>2.92 MB</div>
+                                <div>25.13%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -88,8 +88,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>426 kB</div>
-                                <div>3.92%</div>
+                                <div>437 kB</div>
+                                <div>3.76%</div>
                             </small>
                         </div>
                     </section>
